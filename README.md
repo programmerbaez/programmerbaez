@@ -8,10 +8,3 @@ I hold a degree in Software Development from SENA and am currently pursuing a de
 My experience includes working with multiple programming languages ​​and frameworks for developing scalable and efficient solutions. Through personal projects on GitHub, I have strengthened my skills in code optimization, user experience (UX/UI), and best software development practices.
 
 I am passionate about continuous learning and creating clean, maintainable software, with a special emphasis on delivering intuitive and high-performance user experiences. Outside of the technical field, I enjoy coffee and the company of cats, interests that complement my professional profile.
-
-# Github Stats
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=programmerbaez&theme=onedark&short_numbers=true)](https://git.io/streak-stats)
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&show_icons=true&theme=onedark)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&layout=donut)](https://github.com/anuraghazra/github-readme-stats)
